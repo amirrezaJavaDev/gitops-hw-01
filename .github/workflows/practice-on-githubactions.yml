@@ -8,4 +8,4 @@ jobs:
       - name: Say Hello
         run: echo "Hello Devops"
       - name: what is inside them
-        run: pwd
+        run: ls -la
